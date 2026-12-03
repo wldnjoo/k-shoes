@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-14",
+  "pages": 32,
+  "dom_scenarios": 96,
+  "html_structure_issues": [],
+  "code_syntax_issues": [],
+  "dom_checks": [
+    "Header, main and footer each appear once; header/footer are body children",
+    "IDs, label/ARIA targets and local href/src resources resolve",
+    "jQuery initialization waits for includes",
+    "Real jQuery menu open/close, single close button, submenu and Escape passed with animations disabled",
+    "4 exhibition tabs and 3 history tabs plus ArrowRight passed",
+    "Member select all/partial selection and submit/button/direct submit blocking passed",
+    "Two slider initializations and 1440/960/390 sizing calculations passed",
+    "30 home date selections plus calendar populated/empty cases passed",
+    "Map unavailable fallback link passed"
+  ],
+  "visual_browser_check": "not_completed: browser current URL could not be confirmed by available tool",
+  "cleanup": {
+    "deleted_empty_directories": 46,
+    "deleted_files": 201,
+    "deleted_bytes": 18080278,
+    "permanent_deletion": "complete",
+    "user_approved": true
+  },
+  "post_deletion_reference_check": {
+    "pages": 32,
+    "files": 242,
+    "local_references": 757,
+    "missing": []
+  },
+  "font_cleanup": {
+    "date": "2026-11-26",
+    "deleted_font_files": 18,
+    "deleted_bytes": 8149197,
+    "removed_font_faces": 6,
+    "removed_weights": {
+      "Pretendard": [
+        100,
+        200,
+        300
+      ],
+      "Noto Sans KR": [
+        300,
+        500
+      ],
+      "Montserrat": [
+        300
+      ]
+    },
+    "retained_font_files": 39,
+    "retained_bytes": 16000507,
+    "pages": 32,
+    "method": "HTML/CSS parser audit including shared fragments, inheritance, responsive/state selectors, and dynamic code; font-weight matching comparison",
+    "font_selection_checks": 16,
+    "font_selection_changes": [],
+    "css_local_references": 63,
+    "missing_css_references": [],
+    "css_syntax_issues": [],
+    "deleted_font_references": [],
+    "changed_preserved_files": [],
+    "visual_browser_check": "not_performed; static font selection and reference checks only",
+    "deleted_files": [
+      {
+        "file": "fonts/Montserrat-Light.eot",
+        "bytes": 198276,
+        "sha256": "aec4c30b7cba17210555bd35ce5b83758714fa33bc66ceed420d7af643276c8a"
+      },
+      {
+        "file": "fonts/Montserrat-Light.ttf",
+        "bytes": 198072,
+        "sha256": "e3a4d568ec1e1909d70a1ecaede97fefdb528d06c05985784756f53399d2b640"
+      },
+      {
+        "file": "fonts/Montserrat-Light.woff",
+        "bytes": 95368,
+        "sha256": "7cf74d49230c2cf75f1a08304cce3c8e69c065d7cccd59a65e70b83b4e103dd5"
+      },
+      {
+        "file": "fonts/Montserrat-Light.woff2",
+        "bytes": 61024,
+        "sha256": "bc21a4891ea4d5040aa7a6d8eeba22fd481a51f32808468ca09285b928c7bb82"
+      },
+      {
+        "file": "fonts/NotoSans-Light.eot",
+        "bytes": 234692,
+        "sha256": "49d915e42fd5b49be9ded4297894d035a31783e29a7cee0309d600f6c209ece5"
+      },
+      {
+        "file": "fonts/NotoSans-Light.otf",
+        "bytes": 397004,
+        "sha256": "864a59f70beedd12179c5f67a11546cbdb89554f6ad544abfe97dd0a800f04c7"
+      },
+      {
+        "file": "fonts/NotoSans-Light.woff",
+        "bytes": 230776,
+        "sha256": "0ed912be627a60388603e4c69704ea2360c3f6d64bee53b9ad0d57223a3dd2d4"
+      },
+      {
+        "file": "fonts/NotoSans-Light.woff2",
+        "bytes": 189760,
+        "sha256": "aacccc8381dde9f0aa6379831fc972b6e7fbebb8529a7adf6fe4e90e9840fe49"
+      },
+      {
+        "file": "fonts/NotoSans-Medium.eot",
+        "bytes": 240161,
+        "sha256": "855ce711ddcaa4831af7b3c08d76bc86abc208e88cce737b964eff34cb1860bf"
+      },
+      {
+        "file": "fonts/NotoSans-Medium.otf",
+        "bytes": 391268,
+        "sha256": "6732e7a61333832d0da40f7c7808f3ce1e0636735fd1ce8390b27a7b4618bff3"
+      },
+      {
+        "file": "fonts/NotoSans-Medium.woff",
+        "bytes": 235812,
+        "sha256": "3bade64fee6c6a050fd764a312fde274a50b414f44f5e14674d9a83cf836cb44"
+      },
+      {
+        "file": "fonts/NotoSans-Medium.woff2",
+        "bytes": 196408,
+        "sha256": "302cb692a03de6e625f7272e5adfe8c75d3069eba320256c9d93572d505a88b9"
+      },
+      {
+        "file": "fonts/Pretendard-ExtraLight.woff",
+        "bytes": 1104104,
+        "sha256": "f8c8f64cec9d0c4b2c675a5cac99b2cef9d34f4b485caf9ec47901314ff8c460"
+      },
+      {
+        "file": "fonts/Pretendard-ExtraLight.woff2",
+        "bytes": 734392,
+        "sha256": "df43dc9165dff4542114674bcd8b79b7daae6dec004004586d5d076fec6fe2aa"
+      },
+      {
+        "file": "fonts/Pretendard-Light.woff",
+        "bytes": 1117204,
+        "sha256": "744e50b9780722eada9afc308712c7d1dc5176d8b46c315d010fa42fffb76fe6"
+      },
+      {
+        "file": "fonts/Pretendard-Light.woff2",
+        "bytes": 757000,
+        "sha256": "b7426635cce2ea2b95c9c802e43fba1c620e0dafaf25f737c069b8b4e09fa841"
+      },
+      {
+        "file": "fonts/Pretendard-Thin.woff",
+        "bytes": 1073072,
+        "sha256": "1c760324692f0d4bdd46f6f2378ce73aaa37056b8673163d1463adaee8b3dee1"
+      },
+      {
+        "file": "fonts/Pretendard-Thin.woff2",
+        "bytes": 694804,
+        "sha256": "1539755224a64719d5b18406762c476db74fcc299b9e4641ca1e9812fbc7a09b"
+      }
+    ]
+  }
+}

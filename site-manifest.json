@@ -1,0 +1,437 @@
+{
+  "pages": [
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=review&wr_id=44248",
+      "file": "bbs/board--e1fa9b4b348d.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/email.php",
+      "file": "sub/email.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/history.php",
+      "file": "sub/history.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=archive&wr_id=3",
+      "file": "bbs/board--9b5ced97b984.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=review&wr_id=44250",
+      "file": "bbs/board--f004a6cca1c6.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/facility.php",
+      "file": "sub/facility.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/organ.php",
+      "file": "sub/organ.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/login.php",
+      "file": "bbs/login.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/location.php",
+      "file": "sub/location.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/ci.php",
+      "file": "sub/ci.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/business.php",
+      "file": "sub/business.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/register.php",
+      "file": "bbs/register.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/multi.php",
+      "file": "sub/multi.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/greeting.php",
+      "file": "sub/greeting.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=review",
+      "file": "bbs/board--df4b5cc76097.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=news&wr_id=44355",
+      "file": "bbs/board--a04841e379e0.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=archive",
+      "file": "bbs/board--2208d6fef923.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/guide.php",
+      "file": "sub/guide.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/rental.php",
+      "file": "sub/rental.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=review&wr_id=44249",
+      "file": "bbs/board--f1e27e8738a6.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/privacy.php",
+      "file": "sub/privacy.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/floor.php",
+      "file": "sub/floor.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=archive&wr_id=4",
+      "file": "bbs/board--3cce67d278b0.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/",
+      "file": "index.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/sitemap.php",
+      "file": "sub/sitemap.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=schedule",
+      "file": "bbs/board--59af426ca71b.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=news&wr_id=44356",
+      "file": "bbs/board--b5f1a594787e.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/vision.php",
+      "file": "sub/vision.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=news",
+      "file": "bbs/board--418ddb841eae.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/training.php",
+      "file": "sub/training.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/bbs/board.php?bo_table=news&wr_id=44354",
+      "file": "bbs/board--25c1b5352e58.html"
+    },
+    {
+      "saved": true,
+      "url": "https://www.k-shoes.kr/sub/amenity.php",
+      "file": "sub/amenity.html"
+    }
+  ],
+  "source": "https://www.k-shoes.kr/",
+  "assets": 451,
+  "failures": [
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/quick_mo.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/bo_ban_05.gif",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/bbs/%22https://static.xx.fbcdn.net/images/emoji.php/v9/t6c/1/16/2764.png%22",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/bo_ban_04.gif",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/bbs/%22https://static.xx.fbcdn.net/images/emoji.php/v9/t15/1/16/1f49b.png%22",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/bo_ban_02.gif",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/bbs/%22https://static.xx.fbcdn.net/images/emoji.php/v9/tac/1/16/1f4cc.png%22",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/bo_ban_01.gif",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/quick_pc.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/site_icon.jpg",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/bo_ban_06.gif",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/bo_ban_03.gif",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/bbs/%22https://static.xx.fbcdn.net/images/emoji.php/v9/t7f/1/16/1f60a.png%22",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/fontawesome-webfont.ttf?v=4.2.0",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/ajax-loader.gif",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/sub/login_ico.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/cate_fresh.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/images/controls.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/fontawesome-webfont.svg?v=4.2.0",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/btn_search.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/select_arr.gif",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/img/icon_view.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/img/sub/m_home.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/fonts/slick.svg",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/img/cmt_btn.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/sub/s_arr.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/fonts/slick.eot?",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/fonts/slick.woff",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/img/gnb_s_plus.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/cate_seach.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/img/icon_good.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/fonts/slick.ttf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/img/icon_bad.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/maps/img/main/fresh_bg.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/img/icon_comment.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/fonts/slick.eot",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/img/close_btn.png",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/images/bx_loader.gif",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/css/img/icon_arw_toleft.gif",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Thin.ttf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-SemiBold.ttf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Regular.ttf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Black.ttf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-ExtraBold.ttf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-SemiBold.otf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Montserrat:wght@100;%20200;%20300;%20400;%20500;%20600;%20700;%20800;%20900&display=swap",
+      "reason": "원격 서버에서 (400) 잘못된 요청 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Light.otf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-ExtraBold.otf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Bold.otf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Light.ttf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Medium.ttf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Black.otf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Thin.otf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-ExtraLight.otf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/MontserratEB.eot?",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Medium.otf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-ExtraLight.ttf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Bold.ttf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    },
+    {
+      "url": "https://www.k-shoes.kr/fonts/Pretendard-Regular.otf",
+      "reason": "원격 서버에서 (404) 찾을 수 없음 오류를 반환했습니다."
+    }
+  ],
+  "cleanup": {
+    "date": "2026-11-14",
+    "pages": 32,
+    "removed_html_comments": 1007,
+    "removed_inactive_inline_scripts": 84,
+    "pruned_css_selectors": 2762,
+    "permanent_deletion": "complete",
+    "deleted_files": 201,
+    "deleted_bytes": 18080278,
+    "deleted_empty_directories": 46,
+    "fonts": {
+      "date": "2026-11-26",
+      "deleted_font_files": 18,
+      "deleted_bytes": 8149197,
+      "removed_font_faces": 6,
+      "removed_weights": {
+        "Pretendard": [
+          100,
+          200,
+          300
+        ],
+        "Noto Sans KR": [
+          300,
+          500
+        ],
+        "Montserrat": [
+          300
+        ]
+      },
+      "retained_font_files": 39,
+      "retained_bytes": 16000507
+    }
+  }
+}
