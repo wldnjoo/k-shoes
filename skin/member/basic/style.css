@@ -1,0 +1,262 @@
+@charset "utf-8";
+.sConBox #fregister {
+  max-width: 900px;
+  margin-right: auto;
+  margin-left: auto;
+}
+#fregister_private table caption {
+  position: absolute;
+  font-size: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+.sConBox #fregister > p {
+  margin: 0 0 20px;
+  padding: 0;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: center;
+  word-break: keep-all;
+  background: none;
+  border: 0;
+}
+.sConBox #fregister_chkall {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.sConBox #fregister_chkall #chk_all {
+  order: -1;
+}
+.sConBox #fregister_chkall label {
+  color: #111;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sConBox #fregister input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--main-color);
+  cursor: pointer;
+}
+.sConBox #fregister section {
+  position: relative;
+  margin: 0 0 24px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e2ddd7;
+  border-radius: 20px;
+  box-shadow: none;
+}
+.sConBox #fregister section h2 {
+  margin: 0;
+  padding: 20px 28px;
+  color: #111;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  text-align: left;
+  background: var(--bg-color);
+  border-bottom: 1px solid #e2ddd7;
+}
+.sConBox #fregister section h2 .fa {
+  margin-right: 4px;
+  color: var(--main-color);
+}
+.sConBox #fregister textarea {
+  display: block;
+  width: 100%;
+  height: 220px;
+  padding: 24px 28px;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.7;
+  background: #fff;
+  border: 0;
+  resize: none;
+}
+.sConBox #fregister textarea:focus {
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.sConBox #fregister_private > div {
+  padding: 24px 28px;
+  background: #fff;
+}
+.sConBox #fregister_private table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.sConBox #fregister_private table th {
+  width: 33.33%;
+  padding: 14px 10px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  background: var(--main-color);
+  border: 1px solid var(--main-color);
+}
+.sConBox #fregister_private table td {
+  padding: 14px 10px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: center;
+  word-break: keep-all;
+  border: 1px solid #ebe6e0;
+}
+.sConBox #fregister .fregister_agree {
+  position: static;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 16px 28px;
+  background: #fff;
+  border-top: 1px solid #ebe6e0;
+}
+.sConBox #fregister .fregister_agree input[type="checkbox"] {
+  order: -1;
+}
+.sConBox #fregister .fregister_agree label {
+  color: #444;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.sConBox #fregister .btn_confirm {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 40px;
+}
+.sConBox #fregister .btn_confirm input[type="button"] {
+  min-width: 220px;
+  height: 56px;
+  margin: 0;
+  padding: 0 30px !important;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  border-radius: 12px;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+.sConBox #fregister .btn_confirm #general-menber {
+  color: #fff;
+  background: var(--main-color);
+  border: 1px solid var(--main-color);
+}
+.sConBox #fregister .btn_confirm #general-menber:hover,
+.sConBox #fregister .btn_confirm #general-menber:focus {
+  background: #b9583f;
+  border-color: #b9583f;
+}
+@media (max-width: 790px) {
+  .sConBox #fregister section {
+    margin: 0 0 20px !important;
+    border-radius: 16px;
+  }
+  .sConBox #fregister section h2 {
+    padding: 18px 22px;
+    font-size: 17px;
+  }
+  .sConBox #fregister textarea {
+    height: 200px;
+    padding: 20px 22px;
+  }
+  .sConBox #fregister_private > div {
+    padding: 20px 22px;
+  }
+  .sConBox #fregister .fregister_agree {
+    padding: 14px 22px !important;
+  }
+  .sConBox #fregister .btn_confirm input[type="button"] {
+    flex: 1;
+    min-width: 0;
+  }
+}
+@media (max-width: 490px) {
+  .sConBox #fregister > p {
+    font-size: 14px;
+  }
+  .sConBox #fregister section h2 {
+    padding: 16px 18px;
+    font-size: 16px;
+  }
+  .sConBox #fregister textarea {
+    height: 180px;
+    padding: 18px;
+    font-size: 13px;
+  }
+  .sConBox #fregister_private > div {
+    padding: 16px 18px;
+  }
+  .sConBox #fregister_private table th,
+  .sConBox #fregister_private table td {
+    padding: 10px 6px;
+    font-size: 13px;
+  }
+  .sConBox #fregister .fregister_agree {
+    justify-content: flex-start;
+    padding: 14px 18px !important;
+  }
+  .sConBox #fregister .fregister_agree label {
+    font-size: 14px;
+  }
+  .sConBox #fregister .btn_confirm {
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 30px;
+  }
+  .sConBox #fregister .btn_confirm input[type="button"] {
+    flex: none;
+    width: 100%;
+    height: 52px;
+    font-size: 16px;
+  }
+}
+#login_fs li {
+  padding: 10px;
+  position: relative;
+  border: #ddd 1px solid;
+  overflow: hidden;
+  margin-top: 10px;
+}
+#login_fs li:first-child {
+  margin-top: 0;
+}
+#login_fs li label {
+  display: inline-block;
+  width: 30px;
+  height: 23px;
+  overflow: hidden;
+  text-indent: -999px;
+  position: absolute;
+  left: 10px;
+  top: 16px;
+}
+#login_fs li div {
+  width: calc(100% - 30px);
+  float: right;
+}
+#login_fs li:nth-child(1) label {
+  background: url(https://www.k-shoes.krhttps://www.k-shoes.kr/maps/img/sub/login_ico.png) 0 0
+    no-repeat;
+}
+#login_fs li:nth-child(2) label {
+  background: url(https://www.k-shoes.krhttps://www.k-shoes.kr/maps/img/sub/login_ico.png)-34px 0
+    no-repeat;
+}
+#login_password_lost {
+  border-right: 1px solid #ddd;
+}

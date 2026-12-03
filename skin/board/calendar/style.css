@@ -1,0 +1,600 @@
+@charset "utf-8";
+div#schedule img {
+  display: inline-block;
+  height: 16px;
+  margin-top: -4px;
+  margin-right: 2px;
+}
+#sub_content .wrap {
+  width: auto;
+  padding: 0;
+}
+#schedule > table,
+#schedule > table > tbody,
+#schedule > table > tbody > tr {
+  display: block;
+  width: 100%;
+}
+#schedule > table {
+  margin-bottom: 40px;
+}
+#schedule > table td {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  height: auto;
+  padding: 0;
+}
+#schedule .fg_prev {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  color: #666;
+  font-family: var(--point-text);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.08em;
+  background: #fff;
+  border: 1px solid #e2ddd7;
+  border-radius: 50%;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+#schedule > table td > a.fg_prev:first-of-type,
+#schedule > table td > a.fg_prev:last-of-type {
+  color: #999;
+  background: var(--bg-color);
+  border-color: var(--bg-color);
+}
+#schedule .fg_prev:hover,
+#schedule .fg_prev:focus {
+  color: #fff !important;
+  background: var(--main-color) !important;
+  border-color: var(--main-color) !important;
+}
+#schedule .fg_month_title {
+  margin: 0 24px;
+}
+#schedule .fg_month_title a {
+  color: #111;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+#schedule .fg_month_title a:hover {
+  color: var(--main-color);
+}
+.calendar {
+  width: 100%;
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #e2ddd7;
+  border-radius: 20px;
+  -webkit-overflow-scrolling: touch;
+}
+.calendar table {
+  width: 100%;
+  min-width: 700px;
+  table-layout: fixed;
+  border: 0;
+  border-collapse: collapse;
+}
+.calendar table th,
+.calendar table td {
+  padding: 0;
+  border: 0;
+}
+.calendar thead tr,
+.calendar table th {
+  background: var(--main-color);
+}
+.calendar table th {
+  height: 60px;
+  color: #fff !important;
+  font-family: var(--point-text);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.12em;
+}
+.calendar table th + th {
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+}
+.calendar tbody td {
+  width: calc(100% / 7);
+  height: 130px;
+  padding: 14px 12px;
+  color: #111;
+  font-size: 13px;
+  line-height: 1.4;
+  vertical-align: top;
+  word-break: keep-all;
+  background: #fff;
+  border-top: 1px solid #ebe6e0;
+  transition: background 0.2s ease;
+}
+.calendar tbody td + td {
+  border-left: 1px solid #ebe6e0;
+}
+.calendar tbody tr:first-child td {
+  border-top: 0;
+}
+.calendar tbody td:hover {
+  background: #fffaf8;
+}
+.calendar tbody td[bgcolor="f9fafe"i] {
+  background: #faf8f5;
+}
+.calendar tbody td[bgcolor="f9fafe"i]:hover {
+  background: #faf8f5;
+}
+.calendar tbody td[bgcolor="#DEFADE"i] {
+  background: rgba(207, 105, 81, 0.05);
+}
+.calendar tbody td > font:first-child,
+.calendar tbody td > a:first-child > font {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  margin: -6px 0 0-6px;
+  color: #111 !important;
+  font-family: var(--point-text);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  border: 1px solid transparent;
+  border-radius: 50%;
+}
+.calendar tbody td > font:first-child[style*="red"],
+.calendar tbody td > a:first-child > font[style*="red"] {
+  color: var(--main-color) !important;
+}
+.calendar tbody td > font:first-child[style*="blue"],
+.calendar tbody td > a:first-child > font[style*="blue"] {
+  color: #3f5873 !important;
+}
+.calendar tbody td > a:first-child:hover > font {
+  border-color: #e2ddd7;
+}
+.calendar tbody td[bgcolor="#DEFADE"i] > font:first-child,
+.calendar tbody td[bgcolor="#DEFADE"i] > a:first-child > font {
+  color: var(--main-color) !important;
+  border-color: var(--main-color);
+}
+.calendar tbody td font[color] {
+  font-size: 13px !important;
+  font-weight: 600;
+  color: #777;
+}
+.calendar tbody td font[color^="red"] {
+  color: var(--main-color);
+}
+.calendar tbody td font[color^="blue"] {
+  color: #3f5873;
+}
+.calendar tbody td img {
+  display: none !important;
+}
+.calendar tbody td [id^="subject_"] {
+  position: relative;
+  display: block;
+  padding-left: 12px;
+  overflow: hidden;
+  color: #111;
+  font-size: 13px !important;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  transition: color 0.2s ease;
+}
+.calendar tbody td [id^="subject_"]:first-child {
+  margin-top: 6px;
+}
+.calendar tbody td [id^="subject_"]::before {
+  position: absolute;
+  top: 0.5em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  background: var(--main-color);
+  border-radius: 50%;
+  content: "";
+}
+.calendar tbody td [id^="subject_"] b {
+  font-weight: 600;
+}
+.calendar tbody td a[id^="subject_"]:hover {
+  color: var(--main-color);
+}
+#bo_list > p {
+  display: none;
+  margin-top: 14px;
+  color: #777;
+  font-size: 14px;
+}
+#today_schedule {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  margin-top: 60px;
+  overflow: hidden;
+  text-align: left;
+  background: var(--bg-color);
+  border-radius: 24px;
+}
+#today_schedule h3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+  color: var(--main-color);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  border-right: 1px solid #e2ddd7;
+}
+#today_schedule h3::before {
+  display: block;
+  margin-bottom: 6px;
+  color: #111;
+  font-family: var(--point-text);
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  content: "TODAY";
+}
+#today_schedule > div {
+  margin: 0;
+  padding: 20px 45px;
+}
+#today_schedule > div:empty::before {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  min-height: 80px;
+  color: #777;
+  font-size: 16px;
+  content: "오늘 등록된 일정이 없습니다.";
+}
+#today_schedule.is_other_day > div:empty::before {
+  content: "등록된 일정이 없습니다.";
+}
+#today_schedule.is_other_day h3::before {
+  content: attr(data-date);
+}
+.calendar tbody td[data-day] {
+  cursor: pointer;
+}
+.calendar tbody td.is_selected,
+.calendar tbody td.is_selected:hover {
+  background: rgba(207, 105, 81, 0.08);
+  box-shadow: inset 0 0 0 2px var(--main-color);
+}
+.calendar tbody td.is_selected > font:first-child,
+.calendar tbody td.is_selected > a:first-child > font {
+  color: #fff !important;
+  background: var(--main-color);
+  border-color: var(--main-color);
+}
+#today_schedule > div > br {
+  display: none;
+}
+#today_schedule > div > p {
+  padding: 20px 0;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+  word-break: keep-all;
+  border-bottom: 1px solid #e2ddd7;
+}
+#today_schedule > div > p:last-of-type {
+  border-bottom: 0;
+}
+#today_schedule > div > p img {
+  display: none;
+}
+#today_schedule > div > p b {
+  margin-right: 6px;
+  color: #111;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+#today_schedule > div > p a:hover b {
+  color: var(--main-color);
+}
+.bo_v_com li a {
+  display: inline-block;
+  background: var(--main-color);
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  padding: 8px 11px;
+}
+#bo_list .td_datetime {
+  width: 110px;
+  text-align: center;
+}
+.td_subject img {
+  margin-left: 3px;
+}
+#bo_sch {
+  margin-bottom: 10px;
+  padding-top: 5px;
+  text-align: center;
+}
+#bo_sch legend {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  font-size: 0;
+  line-height: 0;
+  text-indent: -9999em;
+  overflow: hidden;
+}
+#bo_v {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+#bo_v_title {
+  padding: 20px;
+  font-size: 1.2em;
+}
+#bo_v_info {
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+}
+#bo_v_info h2 {
+  margin: 0;
+  padding: 0;
+  height: 0;
+  overflow: hidden;
+}
+#bo_v_info strong {
+  display: inline-block;
+  margin: 0 15px 0 5px;
+  font-weight: normal;
+}
+#bo_v_top {
+  margin: 0 0 10px;
+  padding: 10px 0;
+  zoom: 1;
+}
+#bo_v_top:after {
+  display: block;
+  visibility: hidden;
+  clear: both;
+  content: "";
+}
+#bo_v_top h2 {
+  margin: 0;
+  padding: 0;
+  height: 0;
+  overflow: hidden;
+}
+#bo_v_top ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bo_v_nb {
+  float: left;
+}
+.bo_v_nb li {
+  float: left;
+  margin-right: 5px;
+}
+.bo_v_com {
+  float: right;
+}
+.bo_v_com li {
+  float: left;
+  margin-left: 5px;
+}
+#bo_v_atc {
+  min-height: 200px;
+  height: auto !important;
+  height: 200px;
+}
+#bo_v_atc_title {
+  position: absolute;
+  font-size: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+#bo_v_img {
+  margin: 0 0 10px;
+  width: 100%;
+  overflow: hidden;
+  zoom: 1;
+}
+#bo_v_img:after {
+  display: block;
+  visibility: hidden;
+  clear: both;
+  content: "";
+}
+#bo_v_img img {
+  margin-bottom: 20px;
+  max-width: 100%;
+  height: auto;
+}
+#bo_v_con {
+  margin-bottom: 30px;
+  width: 100%;
+  line-height: 1.7em;
+  word-break: break-all;
+  overflow: hidden;
+}
+#bo_v_con a {
+  color: #000;
+  text-decoration: underline;
+}
+#bo_v_con img {
+  max-width: 100%;
+  height: auto;
+}
+@media (max-width: 1080px) {
+  #schedule > table td {
+    flex-wrap: wrap;
+  }
+  #schedule .fg_month_title {
+    margin: 0 16px;
+  }
+  #schedule .fg_month_title a {
+    font-size: 32px;
+  }
+  .calendar tbody td {
+    height: 115px;
+    padding: 12px 10px;
+  }
+  #today_schedule {
+    grid-template-columns: 180px minmax(0, 1fr);
+  }
+  #today_schedule h3 {
+    padding: 35px 30px;
+  }
+  #today_schedule > div {
+    padding: 15px 35px;
+  }
+}
+@media (max-width: 790px) {
+  #schedule > table {
+    margin-bottom: 30px;
+  }
+  #schedule .fg_prev {
+    width: 38px;
+    height: 38px;
+    font-size: 13px;
+  }
+  #schedule .fg_month_title {
+    margin: 0 10px;
+  }
+  #schedule .fg_month_title a {
+    font-size: 26px;
+  }
+  .calendar {
+    border-radius: 12px;
+  }
+  .calendar table th {
+    height: 50px;
+    font-size: 13px;
+  }
+  .calendar tbody td {
+    height: 105px;
+    padding: 10px 8px;
+  }
+  #bo_list > p {
+    display: block;
+  }
+  #today_schedule {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 50px;
+    border-radius: 15px;
+  }
+  #today_schedule h3 {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 30px 30px 20px;
+    border-right: 0;
+    border-bottom: 1px solid #e2ddd7;
+  }
+  #today_schedule h3::before {
+    margin-bottom: 0;
+    font-size: 28px;
+  }
+  #today_schedule > div {
+    padding: 10px 30px 15px;
+  }
+  #today_schedule > div > p {
+    font-size: 15px;
+  }
+  #today_schedule > div > p b {
+    font-size: 16px;
+  }
+}
+@media (max-width: 490px) {
+  #schedule > table td {
+    gap: 5px;
+  }
+  #schedule .fg_prev {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+  #schedule .fg_month_title {
+    margin: 0 6px;
+  }
+  #schedule .fg_month_title a {
+    font-size: 21px;
+  }
+  .calendar table {
+    min-width: 620px;
+  }
+  .calendar table th {
+    height: 44px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+  }
+  .calendar tbody td {
+    height: 95px;
+    padding: 8px 6px;
+  }
+  .calendar tbody td > font:first-child,
+  .calendar tbody td > a:first-child > font {
+    min-width: 28px;
+    height: 28px;
+    margin: -4px 0 0-4px;
+    font-size: 14px;
+  }
+  .calendar tbody td [id^="subject_"] {
+    padding-left: 10px;
+    font-size: 12px !important;
+  }
+  .calendar tbody td font[color] {
+    font-size: 12px !important;
+  }
+  #bo_list > p {
+    font-size: 13px;
+  }
+  #today_schedule {
+    margin-top: 40px;
+  }
+  #today_schedule h3 {
+    padding: 25px 20px 16px;
+    font-size: 15px;
+  }
+  #today_schedule h3::before {
+    font-size: 24px;
+  }
+  #today_schedule > div {
+    padding: 5px 20px 10px;
+  }
+  #today_schedule > div > p {
+    padding: 16px 0;
+    font-size: 14px;
+  }
+  #today_schedule > div > p b {
+    display: block;
+    margin: 0 0 4px;
+    font-size: 15px;
+  }
+  #today_schedule > div:empty::before {
+    min-height: 60px;
+    font-size: 14px;
+  }
+}
