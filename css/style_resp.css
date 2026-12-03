@@ -1,0 +1,182 @@
+@charset "utf-8";
+@media all and (max-width: 1480px) {
+  #hd_wrapper {
+    width: 100%;
+  }
+  #logo {
+    left: 3%;
+  }
+  .wrap {
+    width: 100%;
+    padding: 0 3%;
+    box-sizing: border-box;
+    min-width: 320px;
+  }
+}
+@media all and (max-width: 1300px) {
+  #gnb .gnb_1dli > a {
+    padding: 0 30px;
+  }
+}
+@media all and (min-width: 1001px) {
+  #total_m_lay {
+    display: none;
+  }
+}
+@media all and (max-width: 1200px) {
+  #submenu {
+    width: 100%;
+  }
+  #m_sidebar {
+    display: block;
+  }
+  .sub_container {
+    padding: 0 0 80px 0;
+  }
+  .sub_content {
+    clear: both;
+    width: 100%;
+    float: left;
+    margin-top: 40px;
+  }
+  .sConBox > div {
+    padding: 30px 3%0 3%;
+  }
+  #ft .ft_logo img {
+    display: inline-block;
+    width: auto !important;
+    max-width: inherit;
+    margin-bottom: 10px;
+  }
+}
+@media all and (max-width: 1000px) {
+  img {
+    max-width: 100%;
+  }
+  .sVisual {
+    height: 250px;
+    background-repeat: no-repeat;
+    background-position: top right;
+  }
+  #container #content {
+    width: 100%;
+  }
+  #container #content .sConBox {
+    padding: 50px 10px 50px;
+    max-width: 768px;
+  }
+  .sConBox {
+    width: 100%;
+    margin-top: 0px;
+  }
+  div#bo_list,
+  article#bo_v {
+    width: 100% !important;
+  }
+  div#bo_gall {
+    width: 96% !important;
+    margin: 50px auto;
+    padding: 0;
+  }
+  #bo_v {
+    padding: 20px;
+  }
+  #bo_sch .sch_input {
+    width: 60%;
+  }
+  #sitemap > li {
+    width: 32%;
+  }
+}
+@media all and (max-width: 950px) {
+  #menu_container {
+    height: 73px;
+  }
+  .sVisual {
+    margin-top: 73px;
+  }
+}
+@media all and (max-width: 780px) {
+  .sub_container .wrap {
+    padding: 0;
+  }
+  .sub_content {
+    padding: 0 3%;
+  }
+  #ft:after {
+    content: none;
+  }
+}
+@media all and (max-width: 640px) {
+  footer {
+    height: auto;
+  }
+  address {
+    font-size: 13px;
+    line-height: 16px;
+  }
+  #ft small {
+    font-size: 11px;
+  }
+  .sub_navi_inner {
+    margin-bottom: 20px;
+  }
+  .sConBox h2 {
+    font-size: 20px;
+  }
+  .sConBox h3 {
+    font-size: 18px;
+    line-height: 25px;
+  }
+  #bo_v {
+    padding: 10px;
+  }
+  #bo_sch {
+    width: 100%;
+  }
+  #bo_sch select {
+    display: none;
+  }
+  #bo_sch .sch_input {
+    width: 82%;
+  }
+  #sitemap > li {
+    width: 49%;
+  }
+}
+@media all and (max-width: 600px) {
+  body {
+    font-size: 15px;
+  }
+  #menu_container {
+    height: 65px;
+  }
+  .sVisual {
+    margin-top: 65px;
+  }
+  .sVisual {
+    height: 160px;
+  }
+  #fregister section {
+    margin: 10px auto 60px !important;
+  }
+  #fregister .fregister_agree {
+    top: inherit !important;
+    padding: 10px !important;
+  }
+  .sVisual > div {
+    top: 70%;
+    font-size: 27px;
+  }
+}
+@media all and (max-width: 500px) {
+  #m_sidebar .m_snb > .over span {
+    font-size: 15px;
+    padding-left: 5%;
+  }
+}
+@media all and (max-width: 460px) {
+  .mbskin02 {
+    width: 100%;
+  }
+}
